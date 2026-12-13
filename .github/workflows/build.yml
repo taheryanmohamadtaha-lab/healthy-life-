@@ -26,14 +26,20 @@ jobs:
         with:
           gradle-version: "8.9"
 
+      - name: Check project structure
+        run: |
+          ls -la
+          test -f app/build.gradle.kts || { echo "::error::app/build.gradle.kts not found - the app folder was not uploaded correctly"; exit 1; }
+          find app/src -type f | head -50
+
       - name: Validate Gradle setup
         run: gradle --version && gradle projects
 
       - name: Run unit tests
-        run: gradle testDebugUnitTest --stacktrace
+        run: gradle :app:testDebugUnitTest --stacktrace
 
       - name: Build debug APK
-        run: gradle assembleDebug --stacktrace
+        run: gradle :app:assembleDebug --stacktrace
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
