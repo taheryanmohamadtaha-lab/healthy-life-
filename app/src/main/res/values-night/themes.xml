@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.HLC" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/hlc_cream</item>
+        <item name="android:statusBarColor">@color/hlc_cream</item>
+        <item name="android:navigationBarColor">@color/hlc_cream</item>
+    </style>
+    <color name="hlc_cream">#FF141A16</color>
+</resources>

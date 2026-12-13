@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- soft sage circle -->
+    <path android:fillColor="#FFD7E4D2"
+        android:pathData="M54,54m-34,0a34,34 0,1 1,68 0a34,34 0,1 1,-68 0" />
+    <!-- arc (inspired by the reference's posture arc) -->
+    <path android:strokeColor="#FF8A9A5B" android:strokeWidth="3.2" android:strokeLineCap="round"
+        android:pathData="M37,30 Q54,19 71,30" />
+    <!-- leaf -->
+    <path android:fillColor="#FF4F7A5A"
+        android:pathData="M54,33 C73,44 78,62 54,82 C30,62 35,44 54,33 Z" />
+    <!-- veins -->
+    <path android:strokeColor="#FFF8F3E6" android:strokeWidth="2.4" android:strokeLineCap="round"
+        android:pathData="M54,46 L54,77 M54,60 L64,51 M54,60 L44,51 M54,70 L62,63 M54,70 L46,63" />
+</vector>
